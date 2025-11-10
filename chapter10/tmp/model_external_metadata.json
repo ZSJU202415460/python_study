@@ -1,0 +1,42 @@
+{
+  "train_file": "D:\\download\\pythonproject\\chapter10\\data\\train_neural_network_data.xlsx",
+  "test_file": "D:\\download\\pythonproject\\chapter10\\data\\test_neural_network_data.xlsx",
+  "train_size": 28,
+  "test_size": 21,
+  "class_dist_train": {
+    "0": 6,
+    "1": 22
+  },
+  "class_dist_test": {
+    "0": 4,
+    "1": 17
+  },
+  "features": [
+    "洗涤时间点",
+    "总用水时长",
+    "总停顿时长",
+    "停顿次数",
+    "平均停顿时长",
+    "用水时长",
+    "用水时长/总用水时长",
+    "总用水量",
+    "平均水流量",
+    "水流量波动",
+    "停顿时长波动"
+  ],
+  "metrics_train": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auc": 1.0
+  },
+  "metrics_test": {
+    "accuracy": 0.8571428571428571,
+    "precision": 0.85,
+    "recall": 1.0,
+    "f1": 0.918918918918919,
+    "auc": 0.9117647058823529
+  },
+  "overfit_gap_accuracy": 0.1428571428571429
+}
